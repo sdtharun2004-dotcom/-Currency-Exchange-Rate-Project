@@ -26,10 +26,12 @@ jobs:
       - name: Install libraries
         run: pip install pandas requests
 
+      
       - name: Run currency update
         env:
           EXCHANGE_RATE_API_KEY: ${{ secrets.EXCHANGE_RATE_API_KEY }}
         run: python update_currency.py
+
 
       - name: Save updated files
         run: |
