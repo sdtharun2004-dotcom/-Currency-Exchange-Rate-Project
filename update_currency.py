@@ -7,7 +7,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 # Get API key securely from GitHub
-API_KEY = os.environ["EXCHANGE_RATE_API_KEY"]
+API_KEY = os.environ[" db5cac43637439a76292fc2e"]
 
 BASE = "EUR"
 CURRENCIES = ["USD", "GBP", "INR", "CAD", "AUD"]
